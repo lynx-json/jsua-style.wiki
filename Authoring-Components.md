@@ -24,7 +24,11 @@ function materialCard(mapHeader, mapFooter) {
   ];
 }
 
-// Component Usage
+```
+
+## Component Usage
+
+```js
 var card = document.createElement();
 card.innerHTML = `
   <div data-lynx-hints="header container"></div>
@@ -41,6 +45,6 @@ query(card).each([
   materialCard(mapHeader, mapFooter),
   // modifications...
   map(mappers.slot("footer"), el => el.style.textAlign = "center")
-])
+]);
 
 ```
