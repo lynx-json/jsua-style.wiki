@@ -21,7 +21,7 @@ function materialCard(mapHeader, mapFooter) {
       header => header.style.backgroundColor = "#cccccc"
     ]),
     map(mappers.slot("footer"), [
-      footer => header.style.backgroundColor = "#cccccc"
+      footer => footer.style.backgroundColor = "#cccccc"
     ]),
     when("normal", el => el.style.display = "flex"),
     when("visibility", "hidden", el => el.style.display = "none"),
