@@ -3,6 +3,8 @@ children will be added to the `content` slot, but the function takes two mapping
 and uses them to add specific related elements to the `header` or `footer` slots.
 
 ```js
+import { component, slot, map, mappers, when, setState } from "@lynx-json/jsua-style";
+ 
 function materialCard(mapHeader, mapFooter) {
 
   var innerHTML = `
@@ -20,7 +22,10 @@ function materialCard(mapHeader, mapFooter) {
     ]),
     map(mappers.slot("footer"), [
       footer => header.style.backgroundColor = "#cccccc"
-    ])
+    ]),
+    when("normal", el => el.style.display = "flex"),
+    when("visibility", "hidden", el => el.style.display = "none"),
+    setState("normal")
   ];
 }
 
