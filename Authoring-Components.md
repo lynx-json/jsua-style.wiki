@@ -15,7 +15,6 @@ function materialCard(mapHeader, mapFooter) {
     component("material-card", innerHTML),
     slot("header", mapHeader),
     slot("footer", mapFooter),
-    // Use `map` for element styling
     map(mappers.slot("header"), [
       header => header.style.backgroundColor = "#cccccc"
     ]),
@@ -25,6 +24,7 @@ function materialCard(mapHeader, mapFooter) {
   ];
 }
 
+// Component Usage
 var card = document.createElement();
 card.innerHTML = `
   <div data-lynx-hints="header container"></div>
